@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ---- build stage ------------------------------------------------------------
-FROM rust:1.91-slim-bookworm AS build
+FROM rust:1.100-slim-bookworm AS build
 WORKDIR /app
 RUN apt-get update \
  && apt-get install -y --no-install-recommends git ca-certificates \
